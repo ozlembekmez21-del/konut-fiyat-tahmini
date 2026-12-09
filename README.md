@@ -5,9 +5,9 @@ Konutların özelliklerine (metrekare, oda sayısı, konum vb.) bakarak satış 
 Algoritma: **Destek Vektör Regresyonu (Support Vector Regression – SVR)**.
 
 ## Veri Seti
-- **Kaynak:** <Kaggle/UCI bağlantısını buraya yaz>
-- **Boyut:** <satır x sütun>
-- **Hedef değişken:** <fiyat sütununun adı>
+- **Kaynak:** Simüle (yapay) veri, bkz. `veri_aciklamasi.txt` (gerçek veri kullanırsan kaynak linkini yaz)
+- **Boyut:** 1500 satır x 10 sütun
+- **Hedef değişken:** `fiyat`
 - Dosya: `data/konut.csv`
 
 ## Yapılan Adımlar
@@ -19,18 +19,18 @@ Algoritma: **Destek Vektör Regresyonu (Support Vector Regression – SVR)**.
 ## Sonuçlar
 | Metrik | Değer |
 |---|---|
-| R² | <değer> |
-| MAE | <değer> |
-| RMSE | <değer> |
-| En iyi parametreler | <değer> |
+| R² | 0.9478 |
+| MAE | 113.860 TL |
+| RMSE | 158.303 TL |
+| En iyi parametreler | kernel=rbf, C=10, epsilon=0.1, gamma=auto |
 
-**Yorum:** <R² ve hata değerlerini 2-3 cümleyle yorumla.>
+**Yorum:** Model test verisinde fiyat değişiminin yaklaşık %95'ini açıklıyor (R² = 0.95). Ortalama mutlak hata yaklaşık 114 bin TL, RMSE yaklaşık 158 bin TL; RMSE'nin MAE'den büyük olması bazı konutlarda daha yüksek sapmalar olduğunu gösteriyor. Eğitim (CV R² = 0.94) ve test skorları birbirine yakın olduğu için aşırı öğrenme gözlenmedi.
 
 ## Grafikler
-![Hedef dağılımı](01_hedef_dagilim.png)
-![Korelasyon](02_korelasyon.png)
-![Dağılım](03_dagilim_grafigi.png)
-![Gerçek vs Tahmin](04_gercek_vs_tahmin.png)
+![Hedef dağılımı](figures/01_hedef_dagilim.png)
+![Korelasyon](figures/02_korelasyon.png)
+![Dağılım](figures/03_dagilim_grafigi.png)
+![Gerçek vs Tahmin](figures/04_gercek_vs_tahmin.png)
 
 ## Çalıştırma
 ```bash
@@ -40,7 +40,9 @@ python svr_konut_fiyat.py
 
 ## Dosya Yapısı
 ```
-├── data/konut.csv
+├── data/ (konut.csv, egitim.csv, test.csv)
+├── sonuclar.txt
+├── veri_aciklamasi.txt
 ├── figures/
 ├── svr_konut_fiyat.py
 ├── requirements.txt
