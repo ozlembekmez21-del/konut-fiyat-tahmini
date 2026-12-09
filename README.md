@@ -27,10 +27,10 @@ Algoritma: **Destek Vektör Regresyonu (Support Vector Regression – SVR)**.
 **Yorum:** <R² ve hata değerlerini 2-3 cümleyle yorumla.>
 
 ## Grafikler
-![Hedef dağılımı](figures/01_hedef_dagilim.png)
-![Korelasyon](figures/02_korelasyon.png)
-![Dağılım](figures/03_dagilim_grafigi.png)
-![Gerçek vs Tahmin](figures/04_gercek_vs_tahmin.png)
+![Hedef dağılımı](01_hedef_dagilim.png)
+![Korelasyon](02_korelasyon.png)
+![Dağılım](03_dagilim_grafigi.png)
+![Gerçek vs Tahmin](04_gercek_vs_tahmin.png)
 
 ## Çalıştırma
 ```bash
