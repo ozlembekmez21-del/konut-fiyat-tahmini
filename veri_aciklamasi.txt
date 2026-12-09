@@ -1,0 +1,18 @@
+VERİ SETİ AÇIKLAMASI
+Dosya: data/konut.csv  (1500 satır, 10 sütun)
+NOT: Bu veri seti, ödev için üretilmiş SİMÜLE (yapay) konut verisidir; gerçek ilan verisi değildir.
+
+Sütunlar:
+ilce          : İlçe/bölge (kategorik)
+m2            : Brüt metrekare
+oda_sayisi    : Oda sayısı
+banyo_sayisi  : Banyo sayısı
+bina_yasi     : Bina yaşı (yıl)
+bulundugu_kat : Bulunduğu kat
+isitma_tipi   : Isıtma türü (kategorik)
+otopark       : Otopark var/yok
+balkon        : Balkon var/yok
+fiyat         : Satış fiyatı (TL) - HEDEF DEĞİŞKEN
+
+Eksik değerler: bina_yasi, isitma_tipi, m2 sütunlarında bilinçli olarak bırakılmıştır (ön işleme adımı için).
+egitim.csv: %80 eğitim verisi (1200 satır) | test.csv: %20 test verisi (300 satır) - random_state=42

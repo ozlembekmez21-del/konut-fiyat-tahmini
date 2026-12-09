@@ -1,0 +1,55 @@
+Boyut: (1500, 10)
+
+Veri tipleri:
+ ilce                 str
+m2               float64
+oda_sayisi         int64
+banyo_sayisi       int64
+bina_yasi        float64
+bulundugu_kat      int64
+isitma_tipi          str
+otopark              str
+balkon               str
+fiyat              int64
+dtype: object
+
+İlk 5 satır:
+            ilce     m2  oda_sayisi  ...  otopark  balkon    fiyat
+0        Merkez   53.0           1  ...      Var     Yok   758000
+1    Eski Çarşı   84.0           2  ...      Var     Yok  1043000
+2  Yeni Mahalle  183.0           4  ...      Yok     Var  2919000
+3         Sahil  152.0           5  ...      Var     Var  3221000
+4         Sahil   69.0           1  ...      Var     Var  1352000
+
+[5 rows x 10 columns]
+
+İstatistiksel özet:
+                 count          mean  ...        75%        max
+m2             1485.0  1.139785e+02  ...      142.0      238.0
+oda_sayisi     1500.0  3.266667e+00  ...        4.0        7.0
+banyo_sayisi   1500.0  1.413333e+00  ...        2.0        3.0
+bina_yasi      1460.0  2.161164e+01  ...       33.0       44.0
+bulundugu_kat  1500.0  6.953333e+00  ...       11.0       14.0
+fiyat          1500.0  1.580507e+06  ...  1970250.0  4789000.0
+
+[6 rows x 8 columns]
+
+Eksik değer sayıları:
+ m2             15
+bina_yasi      40
+isitma_tipi    30
+dtype: int64
+
+En iyi parametreler: {'regressor__svr__C': 10, 'regressor__svr__epsilon': 0.1, 'regressor__svr__gamma': 'auto', 'regressor__svr__kernel': 'rbf'}
+CV R² (eğitim): 0.9393
+
+=== TEST SONUÇLARI ===
+R²  : 0.9478
+MAE : 113,860.37
+RMSE: 158,302.82
+
+YORUM:
+- R² = 0.95: model, fiyat değişiminin yaklaşık %95'ini açıklıyor.
+- MAE = 113,860: tahminler ortalama bu kadar sapıyor.
+- RMSE = 158,303: büyük hatalara daha duyarlı; MAE'den belirgin büyükse aykırı değerler var demektir.
+
